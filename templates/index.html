@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Pathfinder Visualizer</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+    <header class = "app-header">
+        <h1>Pathfinder Visualizer</h1>
+        <p> A* pathfinding with dynamic Obstacles</p>
+
+    </header>
+
+<!--ONLY ONE MAIN IS ALLOWED INSIDE THE PAGE 
+ YAHI HAIN ASLI MAIN CONTENT JAHAN PE CONYTROLS , GRID AND STATS DDIKHEGE-->
+
+    <main class ="app-container">
+
+<!--IF WE ARE USING THE SSECTION IT  IS HIGHLY ADVISABLE TO US ETHE HEADING INSIDE IT SO USER GET TO KNOW THE ACTUAL USE OF THIS  -->
+        <section class = "controls-section">
+
+            <h2> Algorithm Control</h2>
+
+            <button id ="start-btn">Set Start</button>
+
+<!-- WE HAVE GIVEN A NAME TO THE BUTTON LIKE HERE ID="START-BTN" SO THAT JAVASCRIPT CAN FIND IT AND EVEN IN CS WE CAN STYLE DIRECTLY AND HERE WE ARE USING ID AS IT IS UNIQUE  
+
+IN BETWEEN START AND BTN THERE IS  DASH(-) IT IS USED FOR THE CODE READABLITY , ALTHOUGH WE CAN ALSO WRITE IT IN A  camelCase(startBtn) OR IN ANY OTHER WAY ALSO , BUT IN HTML/CSS DASH IS COMMON CONVENTION -->
+
+<!-- SET START __THIS IS THE TEXT WHICH WILL BE SEEN ON THE BUTTON -->
+
+            <button id="goal-btn">Set Goal</button>
+<!--
+USER WILL MAKE MORE THAN 1 WALL THAT'S WHY IT IS WRITTEN DRAW WALLS -->
+
+            <button id="wall-btn">Draw Walls</button>
+
+<!-- JS WILL RUN THE ALGORITHM THROUGH THIS -->
+
+            <button id="run-btn">Run A*</button>
+
+            <button id="reset-btn">Reset</button>
+        
+        </section>
+
+<!-- RULE:- AGAR KISI CHEEZ KA HEADING HAIN TOH SECTION HI USE KARNA HAIN WARNA HUM USS CHEEZ KO DIV KE ANDAR WRAPP KAR SAKHTE HAIN  -->
+
+        <section class ="grid-container">
+            <!-- TITLE OF THIS SECTION (USER NEED TO KNOW WHERE HE IS GOING) -->
+
+            <h2> Pathfinding Grid</h2> 
+
+<!-- WRAPPER BOX -->
+            <div id ="grid-container">
+                Grid will be implemented here.
+            </div>
+
+        </section>
+<!-- YAHAN PHE HUME EXPLORED NODES , PATH KA  LENGTH, HEURISTIC AUR ALGO KE PERFORMNACES KE NUMBERS DIKHEGE -->
+        <section class ="statistics-section">
+
+            <h2>Algorithm Statistics</h2>
+
+            <p> Explored Nodes: <span id ="explored-count">0</span></p>
+
+<!-- JAB ALGORITHM PATH DHUNDHEGA TOH US PATH MEIN KITNE STEPS LAGE VOH YEH BATAYEGA THROUGH PATH-LENGTH
+AND INITIALLY YEH AS A 0 SET HOGA 
+-->
+            <p>Path Length: <span id="path-length">0</span></p>
+
+<!-- HEURISTIC ALGO KO GUESS KARNA PADHTA HAIN KI GOAL KITNA DUR HAIN TOH USI TARIKE KO HUM HEURITIC KEHTE HAIN -->
+            <p>Heuristic: <span id="heuristic-name">Manhattan</span></p>
+        </section>
+
+    </main>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+</body>

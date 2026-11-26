@@ -1,0 +1,60 @@
+/* Basic page styling */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    color: #222;
+}
+
+/* Main heading */
+
+h1 {
+    text-align: center;
+    margin-top: 50px;
+    color: #1f2937;
+}
+
+/* Description */
+
+p {
+    text-align: center;
+    font-size: 18px;
+}
+
+
+/* Header */
+
+.app-header {
+    text-align: center;
+    padding: 20px;
+    background-color: #1f2937;
+    color: white;
+}
+
+/* Main application container */
+
+.app-container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Common section styling */
+
+.controls-section,
+.grid-section,
+.statistics-section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* Controls */
+
+.controls-section button {
+    padding: 10px 15px;
+    margin: 5px;
+    cursor: pointer;
+}
